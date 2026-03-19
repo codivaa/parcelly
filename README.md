@@ -22,8 +22,10 @@ Parcelly is a delivery management web application that allows users to send and 
 
 ## Tech Stack
 
-- React (useState for state management)
-- CSS for styling
+- React (Hooks & Component-based architecture)
+- JavaScript (ES6+)
+- CSS (custom styling)
+- Vite (build tool)
 - Frontend-only architecture (no backend integration)
 
 ## Notes
