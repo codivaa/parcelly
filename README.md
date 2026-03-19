@@ -1,4 +1,6 @@
-A modern React-based delivery management web application that allows users to send and receive packages, track deliveries, and manage orders through a clean and intuitive interface.
+# Parcelly
+
+Parcelly is a delivery management web application that allows users to send and receive packages, track deliveries, and manage orders through a clean and intuitive interface.
 
 ## Features
 
