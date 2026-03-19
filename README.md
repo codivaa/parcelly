@@ -1,16 +1,35 @@
-# React + Vite
+# Parcelly
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Parcelly is a delivery management web application that allows users to send and receive packages, track deliveries, and manage orders through a clean and intuitive interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Role-based authentication (Admin & User)
+- Send and receive package workflows
+- Real-time delivery tracking interface
+- Admin dashboard for managing errands and monitoring activity
+- User dashboard with tracking and profile management
 
-## React Compiler
+## Demo Instructions
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- From the home page, click **Log In** or **Sign Up**
+- To access the admin dashboard:
+  - Email: admin@gmail.com
+  - Password: 123
+- For user access:
+  - Use: user@gmail.com or client@gmail.com
+  - Password: 123
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (useState for state management)
+- CSS for styling
+- Frontend-only architecture (no backend integration)
+
+## Notes
+
+This project is a frontend prototype demonstrating UI/UX flows and role-based navigation. Authentication is simulated for demonstration purposes.
+
+## Author
+
+Sassera Angel (codivaa)
